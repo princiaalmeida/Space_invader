@@ -9,3 +9,4 @@ Throughout the tutorial, you will learn how to create the game loop, create a jf
 
 ## Homework:
 You can continue working on this project if you like. You can add additional features to the game, such as letting the aliens fire bullets at you, or giving the aliens health points (HP) so that certain aliens can take more than one bullet. Another feature you can add is keeping track of the high score every time the player resets the game.  
+# Space_invader
